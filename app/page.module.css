@@ -1,0 +1,493 @@
+.home, .launcher { min-height: 100vh; color: #121a24; background: #f3f5f7; }
+.siteHeader { height: 66px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 0 clamp(24px, 5vw, 76px); border-bottom: 1px solid #d9dde2; background: #fff; }
+.siteHeader > button { justify-self: start; padding: 7px 0; color: #45515f; background: transparent; border: 0; font-size: 12px; font-weight: 700; }
+.siteHeader > .shareButton { justify-self: end; padding: 8px 11px; color: #263746; background: #eef1f4; border: 1px solid #d2d8de; border-radius: 4px; }
+.siteHeader > small { justify-self: end; color: #77818c; font-size: 11px; }
+.wordmark { grid-column: 2; display: flex; align-items: center; gap: 10px; }
+.home .wordmark { grid-column: 1; }
+.wordmark img { width: 36px; height: 36px; display: block; }
+.wordmark b { font-size: 15px; letter-spacing: 0; }
+.homeIntro { max-width: 1180px; margin: 0 auto; padding: clamp(54px, 9vh, 104px) 20px 42px; border-bottom: 1px solid #cfd5db; }
+.homeIntro p { margin: 0 0 16px; color: #536373; font-size: 10px; font-weight: 800; letter-spacing: 1.4px; }
+.homeIntro h1 { max-width: 860px; margin: 0; font-size: clamp(42px, 6vw, 76px); line-height: .98; letter-spacing: 0; font-weight: 700; }
+.homeIntro span { display: block; max-width: 700px; margin-top: 23px; color: #596573; font-size: 16px; line-height: 1.6; }
+.scenarioList { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+.scenarioList > button { width: 100%; min-height: 118px; display: grid; grid-template-columns: 58px minmax(0, 1fr) minmax(220px, 330px) 32px; align-items: center; gap: 22px; padding: 20px 8px; text-align: left; color: #151e28; background: transparent; border: 0; border-bottom: 1px solid #cfd5db; transition: background .16s ease, padding .16s ease; }
+.scenarioList > button:hover { padding-left: 18px; padding-right: 18px; background: #fff; }
+.listNumber { color: #66727e; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; }
+.scenarioList b { font-size: clamp(22px, 2.5vw, 31px); letter-spacing: 0; }
+.scenarioList p { margin: 7px 0 0; color: #63707c; font-size: 13px; line-height: 1.4; }
+.scenarioList small { color: #5e6a76; font-size: 11px; line-height: 1.6; }
+.scenarioList i { justify-self: end; color: #455564; font-size: 20px; font-style: normal; }
+.homeFooter { max-width: 1180px; margin: 0 auto; padding: 26px 20px 48px; display: flex; justify-content: space-between; gap: 20px; color: #7a858f; font-size: 10px; }
+
+.scenarioIntro { max-width: 1180px; margin: 0 auto; padding: clamp(44px, 7vh, 80px) 20px 34px; display: grid; grid-template-columns: 76px 1fr; gap: 25px; border-bottom: 1px solid #cfd5db; }
+.scenarioNumber { padding-top: 7px; color: #6b7680; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; }
+.scenarioIntro p { margin: 0 0 11px; color: #66727e; font-size: 11px; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; }
+.scenarioIntro h1 { margin: 0; font-size: clamp(40px, 6vw, 72px); line-height: 1; letter-spacing: 0; }
+.scenarioIntro h2 { max-width: 760px; margin: 17px 0 0; color: #55616e; font-size: clamp(17px, 2vw, 23px); line-height: 1.35; font-weight: 400; }
+.realStory { max-width: 1180px; margin: 0 auto; padding: 24px 20px; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 36px; border-bottom: 1px solid #cfd5db; }
+.realStory span { color: #566777; font-size: 9px; font-weight: 800; letter-spacing: 1px; }
+.realStory p { max-width: 900px; margin: 8px 0 0; color: #2f3c48; font-size: 13px; line-height: 1.55; }
+.realStory a { padding: 9px 11px; color: #234c6b; border: 1px solid #b9c8d3; border-radius: 4px; text-decoration: none; font-size: 10px; font-weight: 700; }
+.storyLine { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 0 20px; border-bottom: 1px solid #cfd5db; }
+.storyLine > div { min-height: 176px; padding: 27px 23px 27px 0; border-right: 1px solid #d5dae0; }
+.storyLine > div + div { padding-left: 23px; }
+.storyLine > div:last-child { border-right: 0; }
+.storyLine span { color: #747f89; font-size: 9px; font-weight: 800; letter-spacing: 1px; }
+.storyLine p { margin: 10px 0 0; color: #2f3a46; font-size: 13px; line-height: 1.55; }
+.modeChooser { max-width: 1180px; margin: 0 auto; padding: 32px 20px 54px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.modeChooser > button { min-height: 148px; display: grid; grid-template-columns: 38px 1fr auto; align-items: center; gap: 18px; padding: 26px; text-align: left; color: #fff; background: #14202c; border: 1px solid #14202c; border-radius: 4px; }
+.modeChooser > button:last-child { color: #17212b; background: #fff; border-color: #cbd2d9; }
+.modeChooser > button > span { align-self: start; padding-top: 4px; color: #91a0ae; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; }
+.modeChooser b { font-size: 22px; }
+.modeChooser p { margin: 8px 0 0; color: #afbac4; font-size: 12px; line-height: 1.5; }
+.modeChooser > button:last-child p { color: #63707b; }
+.modeChooser i { font-style: normal; font-size: 19px; }
+
+.audiencePlayer { min-height: 100vh; height: 100vh; display: grid; place-items: center; overflow: hidden; background: #111a24; }
+.analysisPlayer { height: 100vh; min-height: 720px; display: grid; grid-template-columns: minmax(600px, 1.35fr) minmax(430px, .65fr); overflow: hidden; background: #111a24; }
+.analysisScene { min-width: 0; display: grid; place-items: center; border-right: 1px solid #35404b; background: #111a24; }
+.analysisScene .phone { width: min(385px, 54%); height: min(800px, 88vh); }
+.analysisScene .desktopFrame { width: 94%; height: 78%; }
+
+.phone { position: relative; width: min(410px, 88vw); height: min(820px, 94vh); overflow: hidden; color: #171b20; background: #fff; border: 9px solid #080a0d; border-radius: 46px; box-shadow: 0 28px 80px rgba(0, 0, 0, .45); }
+.phoneDark { color: #fff; background: #11161d; }
+.dynamicIsland { position: absolute; z-index: 20; top: 10px; left: 50%; width: 116px; height: 29px; transform: translateX(-50%); background: #050608; border-radius: 18px; }
+.phoneStatus { position: relative; z-index: 10; height: 47px; display: flex; justify-content: space-between; align-items: center; padding: 9px 23px 0; color: #161a1e; font-size: 10px; }
+.phoneStatusDark { color: #fff; }
+.phoneStatus b { font-size: 11px; }
+.homeBar { position: absolute; z-index: 30; bottom: 7px; left: 50%; width: 130px; height: 5px; transform: translateX(-50%); background: #111; border-radius: 4px; }
+.phoneDark .homeBar { background: #fff; }
+
+.lockScreen { position: absolute; inset: 0; padding: 52px 15px 44px; color: #fff; background: linear-gradient(145deg, rgba(5, 12, 20, .58), rgba(22, 34, 48, .72)), url('/assets/stream-house.jpg') center / cover; }
+.lockClock { display: grid; justify-items: center; margin: 20px 0 35px; text-shadow: 0 2px 8px rgba(0, 0, 0, .3); }
+.lockClock span { font-size: 14px; }
+.lockClock b { margin-top: 2px; font-size: 76px; line-height: 1; font-weight: 300; }
+.notification { width: 100%; display: block; padding: 12px 13px 13px; text-align: left; color: #15191e; background: rgba(249, 250, 251, .91); border: 0; border-radius: 14px; box-shadow: 0 8px 25px rgba(0, 0, 0, .16); backdrop-filter: blur(18px); animation: notificationDrop .55s cubic-bezier(.2, .9, .2, 1) both; }
+@keyframes notificationDrop { from { opacity: 0; transform: translateY(-54px); } to { opacity: 1; transform: none; } }
+.notificationHead { display: flex; align-items: center; gap: 7px; margin-bottom: 7px; }
+.notificationHead b { font-size: 11px; }
+.notificationHead small { margin-left: auto; color: #737b83; font-size: 9px; }
+.appGlyph { width: 21px; height: 21px; display: grid; place-items: center; color: #fff; background: #2b8bf2; border-radius: 5px; font-size: 9px; font-weight: 800; }
+.notification > strong { display: block; font-size: 12px; }
+.notification > p { margin: 3px 0 0; color: #4e565e; font-size: 11px; line-height: 1.35; }
+.notificationSecond { margin-top: 8px; animation-delay: .65s; }
+.finalNotification { border-left: 4px solid #d63d37; }
+.lockActions { position: absolute; left: 25px; right: 25px; bottom: 36px; display: flex; justify-content: space-between; }
+.lockActions span { width: 42px; height: 42px; display: grid; place-items: center; color: transparent; background: rgba(20, 25, 31, .55); border-radius: 50%; }
+
+.messagesApp, .socialDm, .paymentApp, .accountActivity, .mobileBrowser { height: calc(100% - 47px); position: relative; background: #fff; }
+.messageHeader, .socialTop { height: 68px; display: grid; grid-template-columns: 34px 42px 1fr 34px; align-items: center; gap: 4px; padding: 0 10px; border-bottom: 1px solid #e5e7ea; }
+.messageHeader button, .socialTop button { display: grid; place-items: center; color: #2383ed; background: transparent; border: 0; font-size: 22px; }
+.messageHeader > div, .socialTop > div { display: grid; justify-items: center; gap: 2px; }
+.messageHeader b, .socialTop b { font-size: 11px; }
+.messageHeader small, .socialTop small { color: #7d858d; font-size: 8px; }
+.contactAvatar, .socialAvatar { width: 38px; height: 38px; display: grid; place-items: center; color: #fff; background: #7b8792; border-radius: 50%; font-size: 12px; font-weight: 700; }
+.thread, .dmBody { height: calc(100% - 112px); overflow: hidden; padding: 13px 11px; background: #fff; }
+.threadTime { margin: 0 0 12px; color: #8b9299; text-align: center; font-size: 8px; }
+.incoming, .outgoing { width: fit-content; max-width: 78%; margin: 6px 0; padding: 9px 11px; color: #171a1e; background: #e9e9eb; border-radius: 16px 16px 16px 5px; font-size: 11px; line-height: 1.4; }
+.outgoing { margin-left: auto; color: #fff; background: #1683f8; border-radius: 16px 16px 5px 16px; }
+.messageLink, .paymentLink { width: 79%; display: grid; gap: 3px; margin: 7px 0; padding: 0 0 9px; overflow: hidden; text-align: left; color: #1b2a37; background: #f2f3f5; border: 0; border-radius: 15px 15px 15px 5px; }
+.messageLink::before { content: ""; display: block; height: 94px; background: linear-gradient(135deg, #173e64, #2e779b); }
+.messageLink span, .messageLink b, .messageLink small, .paymentLink span, .paymentLink b, .paymentLink small { margin: 0 11px; }
+.messageLink span, .paymentLink span { padding-top: 7px; color: #69737d; font-size: 8px; text-transform: uppercase; }
+.messageLink b, .paymentLink b { font-size: 11px; }
+.messageLink small, .paymentLink small { color: #7d858d; font-size: 8px; }
+.bankLink::before { background: linear-gradient(135deg, #133665, #2d5f91); }
+.senderWarning { width: fit-content; margin: 11px auto; padding: 6px 9px; color: #7c542d; background: #fff8ed; border: 1px solid #f0d7b5; border-radius: 4px; font-size: 8px; }
+.messageComposer, .dmComposer { position: absolute; left: 9px; right: 9px; bottom: 13px; height: 35px; display: flex; align-items: center; gap: 8px; color: #818a93; }
+.messageComposer > span { font-size: 20px; }
+.messageComposer > div, .dmComposer { padding: 8px 11px; border: 1px solid #d5d9de; border-radius: 18px; font-size: 9px; }
+.messageComposer > div { flex: 1; }
+.messageComposer button, .dmComposer button { width: 25px; height: 25px; display: grid; place-items: center; color: #fff; background: #2588ed; border: 0; border-radius: 50%; font-size: 12px; }
+.continueThread { display: block; margin: 14px auto; padding: 7px 11px; color: #2878c8; background: transparent; border: 1px solid #b9d5ef; border-radius: 15px; font-size: 9px; }
+.paymentLink { margin-left: auto; padding-top: 9px; background: #eaf4ff; border-radius: 15px 15px 5px 15px; }
+
+.chromeTop { height: 34px; display: flex; justify-content: space-between; align-items: center; padding: 0 16px; color: #3f4852; background: #f1f2f4; font-size: 8px; }
+.chromeTop b { font-size: 9px; }
+.chromeAddress { height: 37px; display: grid; grid-template-columns: 28px 1fr 24px; align-items: center; margin: 0; padding: 0 11px; color: #55616d; background: #f1f2f4; border-bottom: 1px solid #d8dce0; font-size: 8px; }
+.chromeAddress b { height: 25px; display: grid; place-items: center; padding: 0 8px; overflow: hidden; color: #2d3740; background: #fff; border-radius: 12px; text-overflow: ellipsis; white-space: nowrap; font-size: 8px; font-weight: 500; }
+.chromeAddress span:last-child { text-align: right; }
+.parcelSite { height: calc(100% - 71px); background: #f4f6f8; }
+.parcelSite header { height: 58px; display: flex; align-items: center; padding: 0 22px; background: #fff; border-bottom: 1px solid #dfe3e7; font-size: 17px; }
+.parcelSite header b { color: #1d4770; }
+.parcelSite header span { color: #e0603d; font-weight: 800; }
+.uspsSite header { position: relative; display: grid; grid-template-columns: auto 1fr; gap: 11px; color: #fff; background: #194b82; border-bottom: 5px solid #d64039; }
+.uspsSite header b { color: #fff; font-size: 19px; letter-spacing: 1px; }
+.uspsSite header span { color: #fff; font-size: 8px; font-weight: 600; }
+.uspsSite main > small { color: #194b82; }
+.uspsSite main > button { background: #194b82; }
+.parcelSite main, .bankLogin { width: calc(100% - 32px); margin: 18px auto; padding: 21px; background: #fff; border: 1px solid #dfe3e7; border-radius: 4px; }
+.parcelSite main > small { color: #657a8e; font-size: 8px; font-weight: 700; letter-spacing: .7px; }
+.parcelSite h2, .bankLogin h2 { margin: 9px 0 6px; font-size: 20px; }
+.parcelSite p, .bankLogin p { margin: 0 0 15px; color: #69747f; font-size: 10px; line-height: 1.45; }
+.parcelSite label, .bankLogin label, .permissionDialog label { display: block; margin-top: 9px; color: #4c5966; font-size: 9px; font-weight: 700; }
+.parcelSite input, .bankLogin input, .permissionDialog input { width: 100%; height: 37px; margin-top: 5px; padding: 0 10px; color: #25313d; background: #fff; border: 1px solid #cdd4db; border-radius: 3px; font-size: 10px; }
+.parcelSite input:focus, .bankLogin input:focus, .permissionDialog input:focus { outline: 2px solid #80acd4; border-color: #4f87b9; }
+.parcelSite button, .bankLogin button, .siteSuccess button, .socialLogin button, .videoError button { width: 100%; height: 39px; margin-top: 15px; color: #fff; background: #1c5f98; border: 0; border-radius: 3px; font-size: 10px; font-weight: 700; }
+.fieldPair { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+.siteSuccess, .videoError { height: calc(100% - 71px); display: grid; align-content: center; justify-items: center; padding: 32px; text-align: center; }
+.siteSuccess > span { width: 55px; height: 55px; display: grid; place-items: center; color: #fff; background: #388b61; border-radius: 50%; font-size: 9px; text-transform: uppercase; }
+.siteSuccess h2, .videoError h2 { margin: 15px 0 6px; font-size: 21px; }
+.siteSuccess p, .videoError p { max-width: 270px; margin: 0; color: #66727d; font-size: 10px; line-height: 1.5; }
+.siteSuccess button, .videoError button { max-width: 240px; }
+
+.socialTop { grid-template-columns: 34px 42px 1fr 34px; }
+.socialTop > div { justify-items: start; }
+.dmBody { padding-top: 18px; }
+.dmIncoming { width: fit-content; max-width: 78%; margin: 6px 0; padding: 9px 11px; background: #eeeeef; border-radius: 16px 16px 16px 5px; font-size: 10px; line-height: 1.4; }
+.videoMessage { width: 76%; position: relative; margin: 7px 0; padding: 0; overflow: hidden; text-align: left; color: #fff; background: #14191f; border: 0; border-radius: 16px 16px 16px 5px; }
+.videoMessage img { width: 100%; height: 142px; display: block; object-fit: cover; filter: brightness(.68); }
+.videoMessage > span { display: grid; gap: 2px; padding: 9px 11px; }
+.videoMessage b { font-size: 10px; }
+.videoMessage small { color: #b9c0c7; font-size: 8px; }
+.videoMessage i { position: absolute; top: 52px; left: 50%; transform: translateX(-50%); width: 42px; height: 42px; display: grid; place-items: center; background: rgba(0, 0, 0, .56); border: 1px solid rgba(255, 255, 255, .7); border-radius: 50%; font-size: 8px; font-style: normal; text-transform: uppercase; }
+.dmComposer { left: 10px; right: 10px; display: flex; justify-content: space-between; padding: 4px 5px 4px 12px; }
+.dmComposer button { width: auto; padding: 0 9px; color: #2588ed; background: transparent; border-radius: 0; font-size: 9px; }
+.socialLogin { height: calc(100% - 71px); display: grid; align-content: center; justify-items: center; padding: 34px 35px; text-align: center; }
+.instaMark { margin-bottom: 13px; font-family: Georgia, serif; font-size: 29px; font-style: italic; font-weight: 700; }
+.socialLogin h2 { margin: 0; font-size: 17px; }
+.socialLogin p { max-width: 250px; margin: 7px 0 17px; color: #7a838c; font-size: 9px; line-height: 1.45; }
+.socialLogin input { width: 100%; height: 38px; margin: 4px 0; padding: 0 10px; background: #f8f8f8; border: 1px solid #d9dde1; border-radius: 4px; font-size: 10px; }
+.socialLogin button { background: #2988d8; }
+.socialLogin a { margin-top: 10px; color: #2b6fa9; font-size: 9px; }
+.loadingRing { width: 38px; height: 38px; border: 3px solid #e0e4e7; border-top-color: #4b7eaa; border-radius: 50%; animation: spin .8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.accountActivity header, .paymentApp header { height: 58px; display: grid; grid-template-columns: 35px 1fr 35px; align-items: center; padding: 0 12px; border-bottom: 1px solid #e4e7ea; text-align: center; }
+.accountActivity header button, .paymentApp header button { color: #267cc5; background: transparent; border: 0; font-size: 19px; }
+.accountActivity header b, .paymentApp header b { font-size: 12px; }
+.activityAlert { margin: 18px 14px 9px; padding: 15px; background: #fff6f5; border: 1px solid #ecc5c2; border-radius: 4px; }
+.activityAlert b, .activityAlert span { display: block; }
+.activityAlert b { font-size: 12px; }
+.activityAlert span { margin-top: 4px; color: #7d5a57; font-size: 9px; }
+.activityAlert button { margin-top: 12px; padding: 6px 8px; color: #a33f37; background: #fff; border: 1px solid #dca7a2; border-radius: 3px; font-size: 8px; }
+.activityRow { min-height: 67px; display: flex; align-items: center; gap: 11px; padding: 11px 15px; border-bottom: 1px solid #e8eaed; }
+.activityRow > span { width: 32px; height: 32px; display: grid; place-items: center; color: #fff; background: #c94d46; border-radius: 50%; font-size: 9px; font-weight: 700; }
+.activityRow div { display: grid; gap: 4px; }
+.activityRow b { font-size: 10px; }
+.activityRow small { color: #78818a; font-size: 8px; }
+
+.bankLogin { margin-top: 28px; }
+.bankBrand { margin: -21px -21px 21px; padding: 17px 21px; color: #fff; background: #13365c; font-size: 17px; font-weight: 700; }
+.bankLogin > small { display: block; margin-top: 12px; color: #4c6f92; text-align: center; font-size: 8px; }
+.otpBanner { margin-bottom: 14px; padding: 9px; color: #263440; background: #eef3f7; border: 1px solid #d6dee5; border-radius: 4px; font-size: 8px; line-height: 1.4; }
+.otpBanner b { display: block; margin-bottom: 3px; }
+
+.recipient { display: grid; justify-items: center; gap: 5px; margin-top: 29px; }
+.recipient > span { width: 56px; height: 56px; display: grid; place-items: center; color: #fff; background: #4f6e8d; border-radius: 50%; font-size: 15px; }
+.recipient b { font-size: 14px; }
+.recipient small { color: #a34b42; font-size: 9px; font-weight: 700; }
+.zelleApp header { color: #fff; background: #6d1ed4; border-bottom: 0; }
+.zelleApp header button { color: #fff; }
+.zelleApp .recipient > span { background: #6d1ed4; }
+.zelleApp > button, .zelleApp .reviewTransfer > button { background: #6d1ed4; }
+.amount { display: flex; justify-content: center; align-items: start; gap: 4px; margin: 37px 0 24px; }
+.amount span { padding-top: 8px; color: #53606c; font-size: 20px; }
+.amount b { font-size: 48px; font-weight: 400; }
+.paymentWarning { margin: 0 24px; padding: 11px; color: #765b38; background: #fff8ed; border: 1px solid #eedab7; font-size: 9px; line-height: 1.4; }
+.paymentApp > button, .reviewTransfer > button { position: absolute; left: 22px; right: 22px; bottom: 42px; height: 43px; color: #fff; background: #245f93; border: 0; border-radius: 4px; font-size: 11px; font-weight: 700; }
+.paymentApp.zelleApp > button, .paymentApp.zelleApp .reviewTransfer > button { background: #6d1ed4; }
+.reviewTransfer { padding: 34px 25px; text-align: center; }
+.reviewTransfer > small { color: #75808b; font-size: 8px; letter-spacing: .8px; }
+.reviewTransfer > strong { display: block; margin: 9px 0 4px; font-size: 41px; font-weight: 400; }
+.reviewTransfer > span { color: #5f6a75; font-size: 10px; }
+.reviewTransfer dl { margin: 27px 0 0; padding: 14px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; border-top: 1px solid #e0e4e8; border-bottom: 1px solid #e0e4e8; text-align: left; font-size: 9px; }
+.reviewTransfer dt { color: #747e88; }
+.reviewTransfer dd { margin: 0; text-align: right; }
+.reviewTransfer p { color: #a34b42; font-size: 8px; }
+.callScreen { height: calc(100% - 47px); display: grid; align-content: start; justify-items: center; padding-top: 68px; color: #fff; background: linear-gradient(#27333f, #11171e); }
+.callScreen > small { color: #c4cad0; font-size: 10px; text-transform: uppercase; }
+.callAvatar { width: 94px; height: 94px; display: grid; place-items: center; margin: 24px 0 15px; color: #fff; background: #607286; border-radius: 50%; font-size: 32px; }
+.callScreen h2 { margin: 0; font-size: 30px; }
+.callScreen > p { margin: 5px 0; color: #b4bdc5; font-size: 12px; }
+.transferToast { width: calc(100% - 32px); display: grid; gap: 4px; margin-top: 36px; padding: 13px; color: #1b2229; background: rgba(255, 255, 255, .91); border-radius: 12px; }
+.transferToast b { font-size: 11px; }
+.transferToast span { color: #56616c; font-size: 9px; }
+.callActions { position: absolute; left: 55px; right: 55px; bottom: 52px; display: flex; justify-content: space-between; }
+.callActions button { width: 60px; height: 60px; color: #fff; border: 0; border-radius: 50%; font-size: 9px; }
+.decline { background: #d84842; }
+.accept { background: #35a45f; }
+
+.desktopFrame { position: relative; width: min(1180px, 94vw); height: min(740px, 88vh); overflow: hidden; background: #e8ebee; border: 12px solid #080b0e; border-radius: 11px; box-shadow: 0 30px 85px rgba(0, 0, 0, .48); }
+.desktopCamera { position: absolute; z-index: 20; top: -7px; left: 50%; width: 7px; height: 7px; transform: translateX(-50%); background: #2b3440; border-radius: 50%; }
+.desktopBrowser, .fullWarning, .callDesk, .supportSite, .permissionDesk, .remoteDesktop, .bankExposure { position: absolute; inset: 0; }
+.desktopTabs { height: 39px; display: flex; align-items: center; gap: 8px; padding: 0 12px; background: #d8dde2; }
+.desktopTabs i { width: 10px; height: 10px; background: #dc625a; border-radius: 50%; }
+.desktopTabs i:nth-child(2) { background: #ddb84f; }
+.desktopTabs i:nth-child(3) { background: #56ad6d; }
+.desktopTabs span { margin-left: 13px; padding: 8px 60px 8px 13px; color: #4c5965; background: #fff; border-radius: 5px 5px 0 0; font-size: 10px; }
+.desktopAddress { height: 36px; margin: 0; padding: 10px 20%; color: #596572; background: #fff; border-bottom: 1px solid #d8dde2; text-align: center; font-size: 10px; }
+.newsContent { height: calc(100% - 75px); color: #17222d; background: #fff; }
+.newsContent > header { padding: 18px 45px; color: #fff; background: #172f45; border-bottom: 4px solid #c44c3f; font-size: 15px; font-weight: 800; letter-spacing: 1px; }
+.newsContent > main { max-width: 720px; padding: 58px 62px; }
+.newsContent small { color: #a23c34; font-size: 10px; font-weight: 800; letter-spacing: 1px; }
+.newsContent h1 { max-width: 610px; margin: 13px 0 10px; font-size: 43px; line-height: 1.04; }
+.newsContent p { max-width: 610px; color: #5b6873; font-size: 14px; line-height: 1.55; }
+.newsContent main > div { display: flex; gap: 12px; margin-top: 28px; }
+.newsContent main > div span { padding: 9px 12px; color: #52606d; background: #eef2f5; border: 1px solid #dce2e7; font-size: 9px; }
+.securityPopup { position: absolute; top: 50%; left: 50%; width: 480px; transform: translate(-50%, -44%); background: #fff; border: 1px solid #9da8b3; box-shadow: 0 20px 55px rgba(0, 0, 0, .45); }
+.securityPopup header { height: 35px; display: flex; justify-content: space-between; align-items: center; padding: 0 12px; color: #344250; background: #e4e8ec; font-size: 10px; font-weight: 700; }
+.securityPopup main { padding: 24px; text-align: center; }
+.securityPopup main > b { width: 54px; height: 54px; display: grid; place-items: center; margin: auto; color: #fff; background: #cc3d38; border-radius: 50%; font-size: 31px; }
+.securityPopup h2 { margin: 13px 0 5px; color: #b82e2a; font-size: 25px; }
+.securityPopup p { color: #5d6873; font-size: 12px; }
+.securityPopup main > div { margin: 17px 0; color: #596572; text-align: left; font-size: 10px; }
+.securityPopup main > div strong { float: right; color: #b82e2a; }
+.securityPopup main > div i { height: 7px; display: block; margin-top: 7px; overflow: hidden; background: #e2e6e9; }
+.securityPopup main > div em { width: 87%; height: 100%; display: block; background: #cf403a; }
+.securityPopup button, .fullWarning button, .agentPanel button, .supportSite main > button { height: 41px; padding: 0 18px; color: #fff; background: #c63a35; border: 0; border-radius: 3px; font-size: 11px; font-weight: 700; }
+
+.fullWarning { color: #fff; background: #131b24; }
+.fullWarning > header { padding: 13px 20px; background: #bc322e; font-size: 12px; font-weight: 800; letter-spacing: .8px; }
+.fullWarning > main { max-width: 650px; margin: auto; padding: 70px 30px; text-align: center; }
+.fullWarning main > span { width: 75px; height: 75px; display: grid; place-items: center; margin: auto; color: #fff; background: #c63a35; border-radius: 50%; font-size: 42px; }
+.fullWarning h1 { margin: 21px 0 8px; font-size: 42px; }
+.fullWarning p { color: #c2c9d0; font-size: 15px; line-height: 1.5; }
+.warningTimer { margin: 28px 0; padding: 15px 18px; display: flex; justify-content: space-between; align-items: center; background: #202c37; border: 1px solid #3a4a59; text-align: left; }
+.warningTimer small { color: #aeb8c2; font-size: 11px; text-transform: uppercase; }
+.warningTimer b { color: #ff716b; font-size: 25px; }
+.fullWarning main > small { display: block; margin-top: 13px; color: #84919c; font-size: 10px; }
+.callDesk { background: #e9edf1; }
+.callStrip { height: 56px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 0 25px; color: #fff; background: #192b3b; font-size: 11px; }
+.callStrip small { justify-self: end; color: #8dd4a8; }
+.agentPanel { max-width: 660px; margin: 100px auto; padding: 48px; text-align: center; background: #fff; border: 1px solid #cbd3da; }
+.agentPanel > span { width: 70px; height: 70px; display: grid; place-items: center; margin: auto; color: #fff; background: #506e89; border-radius: 50%; font-size: 20px; font-weight: 700; }
+.agentPanel h2 { margin: 21px 0 9px; font-size: 28px; }
+.agentPanel p { color: #63707b; font-size: 14px; line-height: 1.5; }
+.agentPanel button { margin-top: 16px; background: #315f88; }
+.supportSite { background: #edf1f4; }
+.supportSite > header { height: 58px; display: flex; justify-content: space-between; align-items: center; padding: 0 28px; color: #fff; background: #233d55; }
+.supportSite > header b { font-size: 18px; }
+.supportSite > header span { color: #b8c6d2; font-size: 10px; }
+.supportSite > main { max-width: 590px; margin: 55px auto; padding: 38px; text-align: center; background: #fff; border: 1px solid #cbd4dc; }
+.supportLogo { width: 61px; height: 61px; display: grid; place-items: center; margin: auto; color: #fff; background: #3e78a7; border-radius: 12px; font-size: 25px; font-weight: 800; }
+.supportSite h2 { margin: 18px 0 7px; font-size: 25px; }
+.supportSite p { color: #687580; font-size: 13px; }
+.downloadFile { display: flex; align-items: center; gap: 13px; margin: 23px 0; padding: 13px; background: #f1f4f6; border: 1px solid #d4dbe1; text-align: left; }
+.downloadFile > span { padding: 8px; color: #fff; background: #697988; font-size: 9px; font-weight: 800; }
+.downloadFile div { display: grid; gap: 4px; }
+.downloadFile b { font-size: 11px; }
+.downloadFile small { color: #73808b; font-size: 9px; }
+.supportSite main > button { background: #326b9b; }
+.permissionDesk { display: grid; place-items: center; background: #d5dae0; }
+.permissionDialog { width: 520px; padding: 30px; text-align: center; background: #fff; border: 1px solid #aeb8c1; border-radius: 8px; box-shadow: 0 18px 50px rgba(0, 0, 0, .23); }
+.permissionDialog .supportLogo { width: 52px; height: 52px; }
+.permissionDialog h2 { margin: 17px 0 7px; font-size: 22px; }
+.permissionDialog p { color: #626f7b; font-size: 12px; line-height: 1.5; }
+.permissionDialog label { margin: 19px auto; max-width: 270px; text-align: left; }
+.permissionDialog > div { display: flex; justify-content: flex-end; gap: 8px; }
+.permissionDialog > div button { padding: 8px 15px; color: #3d4b58; background: #fff; border: 1px solid #bdc6ce; border-radius: 4px; font-size: 10px; }
+.permissionDialog > div button:last-child { color: #fff; background: #2e6fa8; border-color: #2e6fa8; }
+.remoteDesktop, .bankExposure { background: linear-gradient(145deg, #4d6880, #283d52); }
+.remoteRibbon { height: 48px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 0 17px; color: #fff; background: #172530; font-size: 10px; }
+.remoteRibbon b { color: #7ee2a0; font-size: 10px; letter-spacing: .6px; }
+.remoteRibbon button, .remoteControl { justify-self: end; padding: 7px 10px; color: #fff; background: #b03a35; border: 0; border-radius: 3px; font-size: 9px; }
+.fakeDesktopIcons { display: flex; gap: 35px; padding: 55px; }
+.fakeDesktopIcons span { width: 70px; height: 70px; display: grid; place-items: center; color: #25384a; background: rgba(255, 255, 255, .88); border-radius: 9px; font-size: 9px; }
+.remoteCursor { position: absolute; left: 66%; top: 57%; color: transparent; }
+.remoteCursor::before { content: ""; display: block; width: 0; height: 0; border-style: solid; border-width: 0 13px 26px 6px; border-color: transparent #fff transparent transparent; transform: rotate(-23deg); filter: drop-shadow(1px 2px 1px #000); animation: remoteMove 2s ease-in-out infinite alternate; }
+@keyframes remoteMove { to { transform: translate(90px, -70px) rotate(-23deg); } }
+.remoteNotice { position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); min-width: 520px; padding: 13px 17px; color: #fff; background: rgba(14, 23, 31, .91); border: 0; border-left: 3px solid #e09a52; text-align: center; font-size: 11px; }
+.remoteNotice b { color: #e7a66e; }
+.exposedBank { width: 78%; height: 68%; margin: 55px auto; overflow: hidden; background: #f7f9fb; box-shadow: 0 18px 45px rgba(0, 0, 0, .35); }
+.exposedBank header { padding: 20px 30px; color: #fff; background: #173d61; font-size: 18px; font-weight: 700; }
+.exposedBank main { padding: 40px; }
+.exposedBank main > small { color: #667481; font-size: 10px; }
+.exposedBank h1 { margin: 8px 0 35px; font-size: 45px; }
+.exposedBank main > div { display: flex; justify-content: space-between; padding: 17px; background: #e9eef2; font-size: 12px; }
+
+.analysisPanel { min-width: 0; height: 100vh; display: grid; grid-template-rows: 58px 1fr 66px; color: #e9edf1; background: #1b2631; }
+.analysisTop { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 0 17px; border-bottom: 1px solid #35424e; }
+.analysisTop button { width: fit-content; padding: 7px 0; color: #aeb8c2; background: transparent; border: 0; font-size: 10px; }
+.analysisTop button:last-child { justify-self: end; }
+.analysisTop span { color: #8594a2; font-size: 9px; text-transform: uppercase; }
+.analysisBody { align-self: center; padding: 35px clamp(25px, 4vw, 52px); }
+.analysisProgress { display: flex; gap: 6px; margin-bottom: 31px; }
+.analysisProgress button { height: 6px; flex: 1; padding: 0; background: #3b4854; border: 0; border-radius: 1px; }
+.analysisProgress button:hover, .analysisProgress button[aria-current="step"] { box-shadow: 0 0 0 2px #1b2631, 0 0 0 3px #71808d; }
+.analysisProgress .progressActive { background: #db9456; }
+.analysisEyebrow { margin: 0 0 10px; color: #d69a66; font-size: 9px; font-weight: 800; letter-spacing: 1.1px; }
+.analysisBody h2 { max-width: 460px; margin: 0 0 35px; font-size: clamp(25px, 2.5vw, 38px); line-height: 1.06; letter-spacing: 0; }
+.analysisBody section { padding: 18px 0; border-top: 1px solid #3a4651; }
+.analysisBody section > span { color: #8998a5; font-size: 9px; font-weight: 800; letter-spacing: .8px; }
+.analysisBody section p { margin: 9px 0 0; color: #c0c9d1; font-size: 13px; line-height: 1.55; }
+.analysisBody .clueSection { border-top-color: #6b5c4d; }
+.clueSection > span { color: #daa16e !important; }
+.stopRule { margin-top: 22px; padding: 15px; color: #dbe5df; background: #263a33; border-left: 3px solid #6abb8a; }
+.stopRule b { font-size: 12px; }
+.stopRule p { margin: 6px 0 0; color: #adbbb3; font-size: 10px; line-height: 1.45; }
+.analysisNav { height: 66px; display: grid; grid-template-columns: minmax(120px, 1fr) auto minmax(150px, 1fr); align-items: stretch; border-top: 1px solid #35424e; }
+.analysisNav button { display: flex; align-items: center; gap: 12px; padding: 0 24px; color: #d8e0e7; background: #202d39; border: 0; font-size: 12px; font-weight: 700; }
+.analysisNav button:disabled { color: #687783; cursor: default; }
+.analysisNav button:last-child { justify-content: space-between; color: #fff; background: #2d5f87; }
+.analysisNav button span { font-size: 18px; }
+.analysisNav small { min-width: 70px; display: grid; place-items: center; color: #8796a3; background: #202d39; font-size: 10px; }
+
+.androidPhone { position: relative; width: min(410px, 88vw); height: min(820px, 94vh); overflow: hidden; color: #171a1e; background: #fff; border: 9px solid #080a0c; border-radius: 34px; box-shadow: 0 28px 80px rgba(0, 0, 0, .45); }
+.androidPhoneDark { color: #fff; background: #12171c; }
+.androidCamera { position: absolute; z-index: 30; top: 12px; left: 50%; width: 11px; height: 11px; transform: translateX(-50%); background: #050607; border: 2px solid #252b31; border-radius: 50%; }
+.androidStatus { position: relative; z-index: 20; height: 39px; display: flex; justify-content: space-between; align-items: center; padding: 8px 19px 0; color: inherit; font-size: 9px; }
+.androidNav { position: absolute; z-index: 40; left: 0; right: 0; bottom: 0; height: 30px; display: flex; justify-content: center; align-items: center; gap: 62px; background: inherit; }
+.androidNav span { width: 8px; height: 8px; border: 1.5px solid currentColor; transform: rotate(45deg); }
+.androidNav b { width: 11px; height: 11px; border: 1.5px solid currentColor; border-radius: 50%; }
+.androidNav i { width: 10px; height: 10px; border: 1.5px solid currentColor; }
+.androidLock { position: absolute; inset: 0; padding: 58px 13px 35px; background: radial-gradient(circle at 70% 24%, rgba(75, 97, 128, .45), transparent 28%), linear-gradient(155deg, #1e2b3c, #090d12 72%); }
+.androidClock { display: grid; justify-items: center; margin: 17px 0 58px; }
+.androidClock b { font-size: 72px; line-height: 1; font-weight: 300; }
+.androidClock span { margin-top: 6px; color: #c6ccd2; font-size: 12px; }
+.androidNotification { width: 100%; display: grid; grid-template-columns: 31px 1fr auto; gap: 9px; padding: 12px; text-align: left; color: #171b1f; background: rgba(247, 249, 250, .94); border: 0; border-radius: 13px; box-shadow: 0 9px 24px rgba(0, 0, 0, .24); animation: notificationDrop .55s cubic-bezier(.2, .9, .2, 1) both; }
+.androidMessageIcon { width: 29px; height: 29px; display: grid; place-items: center; color: #fff; background: #3978d4; border-radius: 8px; font-size: 10px; font-weight: 800; }
+.androidNotification div { display: grid; gap: 3px; }
+.androidNotification b { color: #5f6871; font-size: 8px; }
+.androidNotification strong { font-size: 11px; }
+.androidNotification p { margin: 0; color: #4f5861; font-size: 9px; line-height: 1.35; }
+.androidNotification > small { color: #777f87; font-size: 8px; }
+.androidLockHint { position: absolute; left: 0; right: 0; bottom: 57px; color: #aeb6bd; text-align: center; font-size: 9px; }
+.androidMessages, .androidChrome, .androidSettings, .packageInstaller, .accessibilityScreen, .malwareLock { height: calc(100% - 69px); position: relative; background: #fff; }
+.androidMessages header { height: 62px; display: grid; grid-template-columns: 31px 38px 1fr 31px; align-items: center; gap: 7px; padding: 0 10px; border-bottom: 1px solid #e2e5e8; }
+.androidMessages header button { color: #44515d; background: transparent; border: 0; font-size: 17px; }
+.androidMessages header > span { width: 36px; height: 36px; display: grid; place-items: center; color: #fff; background: #596f88; border-radius: 50%; font-size: 12px; }
+.androidMessages header div { display: grid; gap: 2px; }
+.androidMessages header b { font-size: 11px; }
+.androidMessages header small { color: #78828b; font-size: 8px; }
+.androidMessages main { height: calc(100% - 104px); overflow: hidden; padding: 14px 11px; }
+.androidDate { margin-bottom: 11px; color: #858e96; text-align: center; font-size: 8px; }
+.androidIncoming { width: fit-content; max-width: 82%; margin: 7px 0; padding: 9px 11px; background: #eceff1; border-radius: 14px 14px 14px 4px; font-size: 10px; line-height: 1.4; }
+.gameLinkCard { width: 82%; margin: 8px 0; padding: 0 0 10px; display: grid; gap: 3px; overflow: hidden; text-align: left; color: #1b232b; background: #eef1f3; border: 0; border-radius: 14px 14px 14px 4px; }
+.gameLinkCard > span, .gameLinkCard > strong, .gameLinkCard > small { margin: 0 10px; }
+.gameLinkCard > span { padding-top: 5px; color: #68737d; font-size: 8px; }
+.gameLinkCard > strong { font-size: 10px; }
+.gameLinkCard > small { color: #77828b; font-size: 8px; }
+.gameArt, .gameArtLarge { position: relative; overflow: hidden; display: grid; align-content: end; padding: 13px; color: #fff; background-color: #2274a8; background-image: linear-gradient(30deg, rgba(255,255,255,.14) 12%, transparent 12.5%, transparent 87%, rgba(255,255,255,.14) 87.5%), linear-gradient(150deg, rgba(255,255,255,.14) 12%, transparent 12.5%, transparent 87%, rgba(255,255,255,.14) 87.5%), linear-gradient(30deg, rgba(0,0,0,.12) 12%, transparent 12.5%, transparent 87%, rgba(0,0,0,.12) 87.5%); background-size: 42px 74px; }
+.gameArt { height: 116px; }
+.gameArtLarge { height: 170px; border-radius: 8px; }
+.gameArt::before, .gameArtLarge::before { content: ""; position: absolute; right: 16%; top: 15%; width: 78px; height: 78px; transform: rotate(14deg); background: rgba(255,255,255,.92); border: 9px solid #17212b; box-shadow: 38px 24px 0 rgba(242,190,54,.9), -45px 34px 0 rgba(67,173,102,.85); }
+.gameArt i, .gameArtLarge i { position: absolute; z-index: 1; right: calc(16% + 23px); top: calc(15% + 23px); width: 32px; height: 32px; transform: rotate(14deg); background: #2274a8; }
+.gameArt b, .gameArt small, .gameArtLarge b, .gameArtLarge small { position: relative; z-index: 2; text-shadow: 0 2px 5px #000; }
+.gameArt b, .gameArtLarge b { font-size: 14px; letter-spacing: .8px; }
+.gameArt small, .gameArtLarge small { font-size: 8px; }
+.androidMessages footer { position: absolute; left: 11px; right: 11px; bottom: 8px; padding: 9px 12px; color: #7b848c; border: 1px solid #d7dce0; border-radius: 17px; font-size: 9px; }
+.androidChromeTop { height: 34px; display: grid; grid-template-columns: 1fr 25px 25px; align-items: center; padding: 0 13px; color: #424c55; background: #eef1f3; font-size: 9px; }
+.androidChromeTop span { text-align: center; }
+.androidAddress { height: 36px; margin: 0 9px; padding: 10px 13px; overflow: hidden; color: #303941; background: #fff; border: 1px solid #d9dee2; border-radius: 17px; text-align: center; text-overflow: ellipsis; white-space: nowrap; font-size: 8px; }
+.gameDownloadPage { height: calc(100% - 70px); padding: 17px; background: #f7f8f9; }
+.gameRating { display: grid; gap: 4px; margin: 13px 0; }
+.gameRating b { font-size: 16px; }
+.gameRating span { color: #727c85; font-size: 8px; }
+.gameDownloadPage ul { margin: 11px 0; padding-left: 17px; color: #4f5a64; font-size: 9px; line-height: 1.7; }
+.gameDownloadPage > button { width: 100%; height: 40px; color: #fff; background: #237448; border: 0; border-radius: 4px; font-size: 10px; font-weight: 700; }
+.gameDownloadPage > small { display: block; margin-top: 8px; color: #78828a; text-align: center; font-size: 8px; }
+.dimmedPage { filter: brightness(.55); }
+.androidDownloadSheet { position: absolute; left: 10px; right: 10px; bottom: 10px; padding: 22px 18px 17px; background: #fff; border-radius: 20px; box-shadow: 0 -8px 28px rgba(0, 0, 0, .24); }
+.androidDownloadSheet > span { width: 40px; height: 40px; display: grid; place-items: center; color: #8b601a; background: #fff0c7; border-radius: 50%; font-size: 24px; }
+.androidDownloadSheet h2 { margin: 13px 0 6px; font-size: 18px; }
+.androidDownloadSheet p { color: #5c6670; font-size: 10px; line-height: 1.5; }
+.androidDownloadSheet > div { display: flex; justify-content: flex-end; gap: 9px; margin-top: 18px; }
+.androidDownloadSheet button { padding: 8px 11px; color: #2e6eaa; background: transparent; border: 0; font-size: 9px; font-weight: 700; }
+.androidSettings header, .accessibilityScreen header { height: 55px; display: flex; align-items: center; gap: 14px; padding: 0 14px; border-bottom: 1px solid #e4e7ea; }
+.androidSettings header button, .accessibilityScreen header button { color: #3f4a54; background: transparent; border: 0; font-size: 18px; }
+.androidSettings header b, .accessibilityScreen header b { font-size: 13px; }
+.settingsApp { display: flex; align-items: center; gap: 12px; padding: 22px 17px; }
+.chromeAppIcon { width: 44px; height: 44px; display: grid; place-items: center; color: #fff; background: conic-gradient(#df4b40 0 33%, #e5c345 33% 66%, #3f9a64 66%); border-radius: 50%; font-weight: 800; }
+.settingsApp div { display: grid; gap: 4px; }
+.settingsApp b { font-size: 12px; }
+.settingsApp small { color: #727d86; font-size: 8px; }
+.androidSettings > p { margin: 0 17px 26px; padding: 13px; color: #785926; background: #fff7df; border-radius: 5px; font-size: 9px; line-height: 1.5; }
+.sourceToggle { width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 17px; text-align: left; background: #fff; border: 0; border-top: 1px solid #e5e8eb; border-bottom: 1px solid #e5e8eb; }
+.sourceToggle > div { display: grid; gap: 4px; }
+.sourceToggle b { font-size: 11px; }
+.sourceToggle small { color: #b2433d; font-size: 8px; }
+.sourceToggle > span { width: 40px; height: 22px; display: flex; align-items: center; padding: 2px; background: #c7ccd0; border-radius: 12px; }
+.sourceToggle i { width: 18px; height: 18px; background: #fff; border-radius: 50%; box-shadow: 0 1px 3px rgba(0,0,0,.25); }
+.packageInstaller { display: grid; align-content: center; justify-items: center; padding: 28px; text-align: center; }
+.gameAppIcon { width: 58px; height: 58px; display: grid; place-items: center; color: #fff; background: linear-gradient(145deg, #c33c30, #ef8e32); border-radius: 14px; font-size: 15px; font-weight: 800; }
+.packageInstaller h2 { margin: 18px 0 5px; font-size: 18px; }
+.packageInstaller > b { font-size: 12px; }
+.packageInstaller > p { width: 100%; margin: 24px 0 7px; text-align: left; color: #67727b; font-size: 9px; }
+.packageInstaller ul { width: 100%; margin: 0; padding: 13px 13px 13px 28px; background: #f2f4f5; text-align: left; font-size: 9px; line-height: 1.8; }
+.packageInstaller > small { margin-top: 10px; color: #a0443d; font-size: 8px; }
+.packageInstaller > div { width: 100%; display: flex; justify-content: flex-end; gap: 9px; margin-top: 28px; }
+.packageInstaller button, .accessibilityActions button { padding: 9px 14px; color: #24699d; background: transparent; border: 0; font-size: 10px; font-weight: 700; }
+.accessibilityScreen > .gameAppIcon { margin: 24px auto 11px; }
+.accessibilityScreen > h2 { margin: 0; text-align: center; font-size: 16px; }
+.restrictedWarning { margin: 19px 17px; padding: 13px; color: #7c3f37; background: #fff0ee; border-radius: 5px; font-size: 9px; line-height: 1.45; }
+.accessibilityScreen section { margin: 0 17px; padding: 17px 0; border-top: 1px solid #e0e4e7; border-bottom: 1px solid #e0e4e7; }
+.accessibilityScreen section b { font-size: 12px; }
+.accessibilityScreen section p { color: #5f6a74; font-size: 9px; line-height: 1.5; }
+.accessibilityActions { position: absolute; left: 17px; right: 17px; bottom: 28px; display: flex; justify-content: flex-end; gap: 8px; }
+.accessibilityActions button:last-child { color: #fff; background: #2d6b99; border-radius: 4px; }
+.malwareLock { padding: 29px 22px; color: #fff; background: #12171c; }
+.malwareTop { display: flex; align-items: center; gap: 10px; }
+.malwareTop .gameAppIcon { width: 35px; height: 35px; border-radius: 8px; font-size: 9px; }
+.malwareTop b { font-size: 10px; }
+.lockedDeviceIcon { width: 72px; height: 72px; display: grid; place-items: center; margin: 55px auto 17px; color: #fff; background: #b63831; border-radius: 50%; font-size: 40px; }
+.malwareLock h2 { margin: 0; text-align: center; font-size: 28px; }
+.malwareLock > p { color: #bec5cb; text-align: center; font-size: 11px; line-height: 1.5; }
+.malwareEvents { margin-top: 28px; border-top: 1px solid #36414b; }
+.malwareEvents span { display: flex; justify-content: space-between; padding: 13px 0; color: #e4a09a; border-bottom: 1px solid #36414b; font-size: 9px; }
+.malwareEvents b { color: #c4cbd1; }
+.malwareLock > button { position: absolute; left: 22px; right: 22px; bottom: 45px; height: 43px; color: #fff; background: #a93630; border: 0; border-radius: 4px; font-size: 10px; font-weight: 700; }
+
+.analysisVisual { position: relative; display: grid; place-items: center; }
+.phoneVisual { width: min(385px, 54%); height: min(800px, 88vh); }
+.desktopVisual { width: 94%; height: 78%; }
+.analysisVisual .phone, .analysisVisual .androidPhone, .analysisVisual .desktopFrame { width: 100%; height: 100%; }
+.evidenceLayer { position: absolute; z-index: 100; inset: 0; pointer-events: none; }
+.redline { position: absolute; border: 3px solid #f24d43; box-shadow: 0 0 0 2px rgba(255,255,255,.9), 0 0 22px rgba(242,77,67,.5); }
+.redline::before, .redline::after { content: ""; position: absolute; width: 13px; height: 13px; border-color: #f24d43; }
+.redline::before { top: -7px; left: -7px; border-top: 4px solid #f24d43; border-left: 4px solid #f24d43; }
+.redline::after { right: -7px; bottom: -7px; border-right: 4px solid #f24d43; border-bottom: 4px solid #f24d43; }
+.redline > span { position: absolute; left: -3px; bottom: calc(100% + 6px); width: max-content; max-width: 220px; padding: 6px 8px; color: #fff; background: #d9342c; font-size: 9px; font-weight: 800; line-height: 1.2; letter-spacing: .35px; white-space: normal; }
+.redlineLabelBelow > span { top: calc(100% + 6px); bottom: auto; }
+.redlineLabelInside > span { top: 8px; bottom: auto; left: 8px; }
+.analysisBody { padding-top: 24px; padding-bottom: 24px; }
+.analysisBody h2 { margin-bottom: 20px; }
+.analysisBody section { padding: 13px 0; }
+.analysisBody .actionSection { border-top-color: #466154; }
+.actionSection > span { color: #76c393 !important; }
+.actionSection p { color: #d5e5da !important; font-weight: 700; }
+
+@media (max-width: 900px) {
+  .siteHeader { grid-template-columns: 1fr auto 1fr; padding: 0 14px; }
+  .siteHeader > small { display: none; }
+  .home .siteHeader { grid-template-columns: 1fr; }
+  .home .wordmark { grid-column: 1; justify-self: start; }
+  .scenarioList > button { grid-template-columns: 42px 1fr 25px; gap: 13px; }
+  .scenarioList small { display: none; }
+  .scenarioList i { grid-column: 3; }
+  .storyLine { grid-template-columns: 1fr 1fr; }
+  .realStory { grid-template-columns: 1fr; gap: 13px; }
+  .realStory a { width: fit-content; }
+  .storyLine > div { border-bottom: 1px solid #d5dae0; }
+  .storyLine > div:nth-child(2) { border-right: 0; }
+  .modeChooser { grid-template-columns: 1fr; }
+  .analysisPlayer { grid-template-columns: 1fr; grid-template-rows: 54vh auto; height: auto; min-height: 100vh; overflow: visible; }
+  .analysisScene { border-right: 0; border-bottom: 1px solid #35404b; }
+  .analysisScene .phoneVisual { height: 49vh; width: min(250px, 60%); }
+  .analysisScene .desktopVisual { width: 94%; height: 46vh; }
+  .analysisScene .phone, .analysisScene .androidPhone { border-width: 5px; border-radius: 28px; }
+  .analysisPanel { height: auto; min-height: 560px; }
+}
+
+@media (max-width: 560px) {
+  .siteHeader > button { max-width: 90px; font-size: 10px; }
+  .wordmark b { display: none; }
+  .homeIntro { padding-top: 46px; }
+  .homeIntro h1 { font-size: 43px; }
+  .homeIntro span { font-size: 14px; }
+  .scenarioList > button { min-height: 105px; }
+  .scenarioList b { font-size: 20px; }
+  .scenarioList p { font-size: 11px; }
+  .homeFooter { flex-direction: column; }
+  .scenarioIntro { grid-template-columns: 34px 1fr; gap: 8px; padding-top: 38px; }
+  .scenarioIntro h1 { font-size: 40px; }
+  .storyLine { grid-template-columns: 1fr; }
+  .storyLine > div, .storyLine > div + div { min-height: 0; padding: 20px 0; border-right: 0; }
+  .modeChooser > button { grid-template-columns: 28px 1fr 20px; padding: 20px; }
+  .modeChooser b { font-size: 19px; }
+  .audiencePlayer .phone { width: min(390px, 96vw); height: min(790px, 98vh); border-width: 6px; border-radius: 35px; }
+  .audiencePlayer .androidPhone { width: min(390px, 96vw); height: min(790px, 98vh); border-width: 6px; border-radius: 30px; }
+  .audiencePlayer .desktopFrame { width: 98vw; height: 76vh; border-width: 6px; }
+  .lockClock b { font-size: 65px; }
+}
